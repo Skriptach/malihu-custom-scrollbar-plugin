@@ -2,3 +2,5 @@
 /npm-debug.log
 /examples
 /source-files
+config.bat
+node_modules
